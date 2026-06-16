@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f7fa;
+}
+
+.tasks-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.task-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s;
+}
+
+.task-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.task-card.completed {
+  border-left: 4px solid #2ed573;
+  opacity: 0.8;
+}
+
+.task-card.pending {
+  border-left: 4px solid #ffa502;
+}
+
+.task-content h4 {
+  margin: 0 0 5px 0;
+  color: #2f3542;
+}
+
+.task-content p {
+  margin: 0 0 10px 0;
+  color: #57606f;
+  font-size: 14px;
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-badge.completed {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status-badge.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.task-actions button {
+  margin-left: 8px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.btn-toggle {
+  background: #70a1ff;
+  color: white;
+}
+
+.btn-toggle:hover {
+  background: #1e90ff;
+}
+
+.btn-delete {
+  background: #ff6b81;
+  color: white;
+}
+
+.btn-delete:hover {
+  background: #ff4757;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #a4b0be;
+}
